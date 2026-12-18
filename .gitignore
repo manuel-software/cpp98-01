@@ -41,3 +41,4 @@ ex06/harlFilter
 # Tests
 ex04/empty_file.replace
 ex04/file.replace
+*.pdf

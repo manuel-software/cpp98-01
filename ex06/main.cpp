@@ -34,10 +34,13 @@ int	main( int argc, char *argv[] )
 	switch(i) {
 		case DEBUG :
 			harl.complain("DEBUG");
+			// fall through
 		case INFO :
 			harl.complain("INFO");
+			// fall through
 		case WARNING :
 			harl.complain("WARNING");
+			// fall through
 		case ERROR :
 			harl.complain("ERROR");
 			break ;

@@ -14,10 +14,10 @@
 
 int	main( void )
 {
-	uint	count = 4;
+	unsigned int	count = 4;
 	Zombie*	zombies = zombieHorde(count, "Heap");
 
-	for (uint i = 0; i < count; i++)
+	for (unsigned int i = 0; i < count; i++)
 		(zombies + i)->announce();
 
 	delete [] zombies;

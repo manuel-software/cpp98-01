@@ -1,0 +1,6 @@
+memory address of the string variable: 0xADDRESS
+memory address held by stringPTR: 0xADDRESS
+memory address held by stringREF: 0xADDRESS
+value of the string variable: HI THIS IS BRAIN
+value pointed to by stringPTR: HI THIS IS BRAIN
+value pointed to by stringREF: HI THIS IS BRAIN
